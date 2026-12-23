@@ -13,6 +13,8 @@
 html, body { margin: 0; height: 100%; background: var(--bg); color: var(--text); font: 400 14px/1.45 "Plus Jakarta Sans", system-ui, sans-serif; overscroll-behavior: none; -webkit-text-size-adjust: 100%; -webkit-user-select: none; user-select: none; }
 body { position: fixed; inset: 0; overflow: hidden; }
 main { position: absolute; inset: 0; }
+/* iPhone, dibuka dari Layar Utama: tinggi 100% lebih pendek setinggi status bar sehingga muncul pita kosong di bawah. */
+@media (display-mode: standalone) { html { height: 100vh; } body { bottom: auto; height: 100vh; } }
 h1 { font-size: 19px; margin: 0 0 16px; } h2 { font-size: 19px; margin: 8px 0 4px; } h4 { font-size: 13px; font-weight: 500; color: var(--muted); margin: 22px 4px 8px; }
 b { font-weight: 600; } small { display: block; color: var(--muted); font-size: 12px; } p { margin: 8px 0; } hr { border: 0; border-top: 1px solid var(--line); margin: 14px 0; }
 .muted { color: var(--muted); } .center { text-align: center; padding: 40px 0; } .error { color: var(--error); font-size: 12px; } .accent { color: var(--primary); font-size: 15px; } .big { font-size: 19px; display: block; }
